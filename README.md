@@ -1,4 +1,4 @@
-# Service Canada - Opimization prototyping space
+# Service Canada - Optimization prototyping space
 
 This is a repository used by Service Canada to prototype and test ideas.
 
@@ -31,7 +31,7 @@ If you want to bring a Canada.ca page in GitHub to test ideas:
 
 2) Go to the Canada.ca page, and open the source code
 
-3) Copy the code, starting with the H1 tag, and stopping before a div called "pagedetails", which starts the prefooter with the Report a problem1
+3) Copy the code, starting with the H1 tag, and stopping before a div called "pagedetails", which starts the prefooter with the Report a problem
 
 4) Paste the code in the GitHub file, replace all the code that starts with the H1 and ends right before the 'CONTENT STOPS HERE' comment.
 
@@ -49,7 +49,7 @@ Relative links in GitHub are odd.
 # Service Canada - Espace de prototypage de l'équipe d'optimisation
 
 
-Ceci est un dépôt tilisé par Service Canada pour réaliser des prototypes et tester des idées.
+Ceci est un dépôt utilisé par Service Canada pour réaliser des prototypes et tester des idées.
 
 ## Comment utiliser les modèles
 
